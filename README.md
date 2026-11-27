@@ -1,5 +1,71 @@
-## Hi there 👋
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=110&section=header&text=Welcome%20to%20my%20Profile&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</p>
+
+
+<h1 align="center">Hi, I'm Ahmed</h1>
+<p align="center">
+  💻 Beginner Developer <br>
+  🌱 Learning and building my programming foundation<br>
+  ⚡ Exploring C++ and programming fundamentals<br>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-orange?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOCUS-Backend-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+</p>
+
+---
+
+### 💻 Tech Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,bash,git,github,visualstudio,vscode&perline=8" height="35" />
+</p>
+
+---
+
+### 🚀 What I'm Learning
+
+- 🎯 Building a strong foundation in **C++** and programming fundamentals.
+- 🐚 Exploring **Bash** and the Linux command line.
+- 🧠 Improving my problem-solving and logical thinking.
+
+---
+
+### 🛣️ My Goal
+
+**Backend Development**
+
+My current focus is on understanding programming fundamentals and building a solid foundation before moving deeper into **Backend**.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmed-mohamad&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+📫 Contact Me
+
+<p align="center">
+  <a href="mailto:ahmedmohamed.tuf@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/ahmedmohamad">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning • Building • Improving 🚀</i>
+</p>
 <!--
 **ahmed-mohamad/ahmed-mohamad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
